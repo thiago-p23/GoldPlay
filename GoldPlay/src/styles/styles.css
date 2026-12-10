@@ -1,0 +1,375 @@
+@import url(./global.css);
+
+:root{
+    --color-brand: #F5B700;
+    --color-foreground: #F9F9F9;
+    --color-black: #1A1A1A;
+    --color-gray: #2A2A2A;
+    --color-surface: #2A2A35;
+
+    --font-size-h1: 64px;
+    --font-size-h2: 35px;
+    --font-size-h3: 30px;
+    --font-size-h4: 25px;
+    --font-size-h5: 20px;
+    --font-size-body: 16px;
+    --font-size-caption: 14px;
+    --font-size-button: 16px bold;
+
+    --font-title: "Bebas Neue", sans-serif;
+    --font-body: "Inter", sans-serif;
+    --size-5: 5px;
+}
+
+/* -----------------  header  ----------------- */
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-black);
+}
+
+.header-navigation{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.itens-navigations{
+    display: flex;
+    gap: 25px;
+}
+
+.itens-navigations li a{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.container-search{    
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.container-search form{
+    display: flex;
+    align-items: center;
+    gap: var(--size-5);
+    border: 1px solid var(--color-brand);
+    border-radius: var(--size-5);
+    padding: var(--size-5);
+}
+
+.container-search form input{
+    background-color: transparent;
+    color: var(--color-foreground);
+}
+
+.container-search form input:focus{
+    outline: none;
+}
+
+.container-search form button{
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+}
+
+.btn-header{
+    background-color: var(--color-brand);
+    color: var(--color-black);
+    border-radius: 5px;
+    font-size: var(--font-size-button);
+    font-family: var(--font-body);
+    padding: 10px 15px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 60px;
+    padding-left: 60px;
+    gap: 20px;
+    background-color: var(--color-black);
+    background-image: url(../assets/images/jazzghost.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;    
+}
+
+h1{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h1);
+    font-family: var(--font-title);
+    width: 492px;
+    font-weight: 400;
+}
+
+main p{
+    font-family: var(--font-body);
+    color: var(--color-foreground);
+    font-size: var(--font-size-body);
+    width: 480px;
+}
+
+main span{
+    color: var(--color-brand);
+}
+
+main nav{
+    display: flex;
+    gap: 30px;
+}
+
+.btn-primary, .btn-outline{
+    padding: 10px 45px;
+    border-radius: 5px;
+    font-family: var(--font-body);
+    font-weight: 700;
+}
+
+.btn-primary{
+    background-color: var(--color-brand);
+    color: var(--color-black);
+}
+
+.btn-outline{
+    border: var(--color-brand) solid 1px;
+    color: var(--color-brand);
+}
+
+/* ========== Sections genres =============== */
+
+.section-genre{
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+    background-color: var(--color-black);
+}
+
+.section-genre > div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.section-genre h2{
+    font-family: var(--font-title);
+    font-size: var( --font-size-h2);
+    color: var(--color-foreground);
+    font-weight: 400;
+}
+
+.section-genre h2 span{
+    color: var(--color-brand);
+}
+
+.card-genre{
+    color: var(--color-foreground);
+    position: relative;
+}
+
+.details-genre{
+    position: absolute;
+    left: 15px;
+    bottom: 15px;
+    color: var(--color-foreground);
+}
+
+.details-genre h3{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+    font-weight: 400;    
+}
+
+.details-genre p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.container-genre{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap:20px;
+}
+
+/* SECTION MOVIES */
+
+.section-movie{
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+    background-color: var(--color-gray);
+}
+
+.section-movie>  div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.section-movie h2{
+    color: var(--color-foreground);
+    font-size: var( --font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-movie h2 span{
+    color: var(--color-brand);
+}
+
+.container-movies{
+    display: grid; /*Trata o html como tabela*/
+    grid-template-columns: repeat(6, max-content);
+    gap:20px;
+}
+
+/* SECTION DIFFERENTIATORS */
+
+.section-differentiators{
+    background-color: var(--color-black);
+    display: flex;
+    justify-content: center;
+    padding: 80px 0px;
+}
+
+.section-differentiators > div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.differentiators-content{
+    margin: 60px 50px;
+}
+
+.differentiators-content h2{
+    color: var(--color-foreground);
+    font-size: var( --font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentiators-content h2 span{
+    color: var(--color-brand);
+}
+
+.differentiators-content p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.differentiators-card{
+    background-color: var(--color-gray);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    border-radius: 5px;
+    padding: 30px;
+}
+
+.differentiators-card h3{
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 400;
+}
+
+.differentiators-card p{
+    color:var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    font-weight: 400;
+    width: 214px;
+    text-align: center;
+}
+
+.differentiators-container{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap: 20px;
+}
+
+/* SECTION PLANS */
+
+.section-plans{
+    background-color: var(--color-gray);
+    display: flex;
+    justify-content: center;
+    padding: 80px 0px;
+}
+
+.plans-content h2{
+    color: var(--color-foreground);
+    font-size: var( --font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.plans-content h2 span{
+    color: var(--color-brand);
+}
+
+.plans-content p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.plans-card p{
+    color: var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+}
+
+.plans-card p span{
+    color: var(--color-brand);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+}
+
+.plans-card span1{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.plans-card h3 {
+    color: var(--color-foreground);
+    font-size: var(--font-size-h3);
+    font-family: var(--font-title);
+}
+
+.plans-card span2{ 
+    color: var(--color-brand);
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+}
+
+.plans-card li{
+    color: var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+}
+
+.line{
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+}
+
+/* FOOTER */
+
+footer{
+    padding: 60px 0px;
+    text-align: center;
+    background-color: #000;
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+}
